@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.svg" width="100%" alt="amxrim — dev backend em formação"/>
+<img src="./banner-pixel.svg" width="100%" alt="amxrim — dev backend em formação"/>
 
 <img src="./digitando.svg" width="620" alt="Dev backend em formação · Java + Python · Projetos reais no ar · Codando de madrugada"/>
 
@@ -61,10 +61,10 @@ No momento estou estudando **Java**, **MySQL** e **Linux**, e construindo meu pr
 
 <br/><br/>
 
-<a href="https://github.com/italoamxrim/vemBB"><img src="./card-vembb.svg" width="400" alt="VemBB"/></a>
-<a href="https://github.com/italoamxrim/PAILC"><img src="./card-pailc.svg" width="400" alt="PAILC"/></a>
-<a href="https://github.com/italoamxrim/cardapio"><img src="./card-cardapio.svg" width="400" alt="Cardápio"/></a>
-<a href="https://github.com/italoamxrim/JARVISS"><img src="./card-jarviss.svg" width="400" alt="JARVISS"/></a>
+<a href="https://github.com/italoamxrim/vemBB"><img src="./card-px-vembb.svg" width="400" alt="VemBB"/></a>
+<a href="https://github.com/italoamxrim/PAILC"><img src="./card-px-pailc.svg" width="400" alt="PAILC"/></a>
+<a href="https://github.com/italoamxrim/cardapio"><img src="./card-px-cardapio.svg" width="400" alt="Cardápio"/></a>
+<a href="https://github.com/italoamxrim/JARVISS"><img src="./card-px-jarviss.svg" width="400" alt="JARVISS"/></a>
 
 <br/><br/><br/>
 
