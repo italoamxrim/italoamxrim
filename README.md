@@ -63,10 +63,10 @@ No momento estou estudando **Java**, **MySQL** e **Linux**, e construindo meu pr
 
 ### 🚀 Projetos em destaque
 
-<a href="https://github.com/italoamxrim/vemBB"><img src="https://github-readme-stats.vercel.app/api/pin/?username=italoamxrim&repo=vemBB&bg_color=0d0a1a&title_color=c084fc&text_color=ede9fe&icon_color=22d3ee&border_color=2e1a5c" alt="VemBB"/></a>
-<a href="https://github.com/italoamxrim/PAILC"><img src="https://github-readme-stats.vercel.app/api/pin/?username=italoamxrim&repo=PAILC&bg_color=0d0a1a&title_color=c084fc&text_color=ede9fe&icon_color=22d3ee&border_color=2e1a5c" alt="PAILC"/></a>
-<a href="https://github.com/italoamxrim/cardapio"><img src="https://github-readme-stats.vercel.app/api/pin/?username=italoamxrim&repo=cardapio&bg_color=0d0a1a&title_color=c084fc&text_color=ede9fe&icon_color=22d3ee&border_color=2e1a5c" alt="Cardápio"/></a>
-<a href="https://github.com/italoamxrim/JARVISS"><img src="https://github-readme-stats.vercel.app/api/pin/?username=italoamxrim&repo=JARVISS&bg_color=0d0a1a&title_color=c084fc&text_color=ede9fe&icon_color=22d3ee&border_color=2e1a5c" alt="JARVISS"/></a>
+<a href="https://github.com/italoamxrim/vemBB"><img src="./card-vembb.svg" width="400" alt="VemBB"/></a>
+<a href="https://github.com/italoamxrim/PAILC"><img src="./card-pailc.svg" width="400" alt="PAILC"/></a>
+<a href="https://github.com/italoamxrim/cardapio"><img src="./card-cardapio.svg" width="400" alt="Cardápio"/></a>
+<a href="https://github.com/italoamxrim/JARVISS"><img src="./card-jarviss.svg" width="400" alt="JARVISS"/></a>
 
 <br/><br/>
 
@@ -74,15 +74,8 @@ No momento estou estudando **Java**, **MySQL** e **Linux**, e construindo meu pr
 
 <img src="https://streak-stats.demolab.com?user=italoamxrim&background=0D0A1A&border=2E1A5C&ring=A855F7&fire=E879F9&currStreakNum=EDE9FE&sideNums=C084FC&currStreakLabel=C084FC&sideLabels=A78BFA&dates=8B7BB0&stroke=2E1A5C&locale=pt_BR" alt="GitHub streak"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=italoamxrim&layout=compact&langs_count=6&bg_color=0d0a1a&title_color=c084fc&text_color=ede9fe&border_color=2e1a5c&locale=pt-br" alt="Linguagens mais usadas"/>
 
 <br/><br/>
-
-### 📈 Atividade
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=italoamxrim&bg_color=0d0a1a&color=c084fc&line=a855f7&point=22d3ee&area=true&area_color=7c3aed&hide_border=true&custom_title=Contribui%C3%A7%C3%B5es%20do%20%C3%8Dtalo" width="100%" alt="Gráfico de atividade"/>
-
-<br/>
 
 <sub>👻 feito de madrugada, com café e muito roxo</sub>
 
