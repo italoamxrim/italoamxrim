@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.svg" width="100%" alt="Ítalo Amorim — dev backend em formação"/>
+<img src="./banner.svg" width="100%" alt="amxrim — dev backend em formação"/>
 
 <br/>
 
@@ -18,7 +18,7 @@
 
 ### 👾 Sobre mim
 
-Fala, eu sou o **Ítalo**, estudante de **Análise e Desenvolvimento de Sistemas** na UniMetrocamp, de Hortolândia (SP).
+Fala, eu sou o **Ítalo**, o **amxrim**, estudante de **Análise e Desenvolvimento de Sistemas** na UniMetrocamp, de Hortolândia (SP).
 
 Gosto de tirar ideia do papel e colocar no ar. Hoje eu mantenho o **[VemBB](https://vembb.com.br)**, um app para conhecer pessoas feito em **Python + FastAPI**, rodando no meu próprio servidor Linux com domínio, HTTPS e e-mail transacional.
 
@@ -77,6 +77,8 @@ No momento estou estudando **Java**, **MySQL** e **Linux**, e construindo meu pr
 
 <br/><br/>
 
-<sub>👻 feito de madrugada, com café e muito roxo</sub>
+<img src="./mascote.svg" width="88" alt="Mascote do amxrim"/>
+<br/>
+<sub>feito de madrugada, com café e muito roxo</sub>
 
 </div>
