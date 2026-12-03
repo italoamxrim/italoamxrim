@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#07050f"/>
+      <stop offset="0.6" stop-color="#140b2e"/>
+      <stop offset="1" stop-color="#2a1259"/>
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#c084fc" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#c084fc" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fog" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7c3aed" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#a855f7" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#7c3aed" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e9d5ff"/>
+      <stop offset="0.5" stop-color="#c084fc"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-100%" width="200%" height="300%"><feGaussianBlur stdDeviation="18"/></filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <style>
+      .tw{animation:tw 3s ease-in-out infinite}
+      .tw2{animation:tw 4.5s ease-in-out infinite 1s}
+      .tw3{animation:tw 2.2s ease-in-out infinite .5s}
+      @keyframes tw{0%,100%{opacity:.25}50%{opacity:1}}
+      .fogA{animation:drift 14s ease-in-out infinite alternate}
+      .fogB{animation:drift 18s ease-in-out infinite alternate-reverse}
+      @keyframes drift{from{transform:translateX(-60px)}to{transform:translateX(60px)}}
+      .float{animation:float 6s ease-in-out infinite}
+      @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+      .cursor{animation:blink 1s steps(1) infinite}
+      @keyframes blink{50%{opacity:0}}
+      .type{font-family:'JetBrains Mono','Fira Code',Consolas,monospace}
+    </style>
+  </defs>
+
+  <rect width="1200" height="380" fill="url(#sky)"/>
+
+  <!-- estrelas -->
+  <g fill="#f5f3ff">
+    <circle class="tw" cx="80" cy="60" r="1.6"/><circle class="tw2" cx="190" cy="120" r="1.2"/>
+    <circle class="tw3" cx="320" cy="40" r="1.8"/><circle class="tw" cx="450" cy="95" r="1.1"/>
+    <circle class="tw2" cx="560" cy="30" r="1.5"/><circle class="tw3" cx="690" cy="80" r="1.2"/>
+    <circle class="tw" cx="1120" cy="50" r="1.6"/><circle class="tw2" cx="1040" cy="150" r="1.2"/>
+    <circle class="tw3" cx="140" cy="210" r="1.1"/><circle class="tw" cx="610" cy="150" r="1"/>
+    <circle class="tw2" cx="1160" cy="230" r="1.3"/><circle class="tw3" cx="260" cy="180" r="1"/>
+    <circle class="tw" cx="770" cy="25" r="1.2"/><circle class="tw2" cx="40" cy="150" r="1.3"/>
+  </g>
+
+  <!-- lua -->
+  <g transform="translate(985 110)">
+    <circle r="120" fill="url(#moonGlow)"/>
+    <circle r="54" fill="#ede9fe"/>
+    <circle cx="22" cy="-12" r="50" fill="#1a0e3a"/>
+  </g>
+
+  <!-- névoa -->
+  <g filter="url(#blur)">
+    <ellipse class="fogA" cx="300" cy="330" rx="420" ry="60" fill="url(#fog)"/>
+    <ellipse class="fogB" cx="900" cy="350" rx="460" ry="70" fill="url(#fog)"/>
+  </g>
+
+  <!-- skyline em pixel -->
+  <g fill="#0b0720">
+    <rect x="0" y="300" width="70" height="80"/><rect x="70" y="270" width="50" height="110"/>
+    <rect x="120" y="310" width="60" height="70"/><rect x="180" y="250" width="40" height="130"/>
+    <rect x="220" y="290" width="70" height="90"/><rect x="760" y="280" width="60" height="100"/>
+    <rect x="820" y="240" width="45" height="140"/><rect x="865" y="300" width="70" height="80"/>
+    <rect x="935" y="265" width="55" height="115"/><rect x="990" y="310" width="80" height="70"/>
+    <rect x="1070" y="255" width="50" height="125"/><rect x="1120" y="295" width="80" height="85"/>
+  </g>
+  <g fill="#a855f7">
+    <rect class="tw" x="82" y="285" width="6" height="6"/><rect class="tw2" x="100" y="310" width="6" height="6"/>
+    <rect class="tw3" x="192" y="270" width="6" height="6"/><rect class="tw" x="832" y="260" width="6" height="6"/>
+    <rect class="tw2" x="948" y="290" width="6" height="6"/><rect class="tw3" x="1082" y="280" width="6" height="6"/>
+    <rect class="tw" x="1090" y="320" width="6" height="6"/><rect class="tw2" x="240" y="315" width="6" height="6"/>
+  </g>
+
+  <!-- terminal -->
+  <g class="float">
+    <g transform="translate(330 70)">
+      <rect x="8" y="12" width="540" height="230" rx="14" fill="#a855f7" opacity=".35" filter="url(#soft)"/>
+      <rect width="540" height="230" rx="14" fill="#0f0a1f" stroke="#7c3aed" stroke-width="2"/>
+      <rect width="540" height="36" rx="14" fill="#1d1238"/>
+      <rect y="22" width="540" height="14" fill="#1d1238"/>
+      <circle cx="22" cy="18" r="6" fill="#f472b6"/><circle cx="42" cy="18" r="6" fill="#c084fc"/><circle cx="62" cy="18" r="6" fill="#22d3ee"/>
+      <text x="270" y="23" text-anchor="middle" class="type" font-size="13" fill="#a78bfa">italo@linux: ~</text>
+
+      <text x="24" y="70" class="type" font-size="17" fill="#c084fc">$ <tspan fill="#ede9fe">whoami</tspan></text>
+      <text x="24" y="124" font-family="Poppins,Segoe UI,Arial,sans-serif" font-weight="800" font-size="40" fill="url(#title)">Ítalo Amorim</text>
+      <text x="24" y="160" class="type" font-size="17" fill="#a78bfa">// dev backend em formação · ADS</text>
+      <text x="24" y="202" class="type" font-size="17" fill="#c084fc">$ <tspan fill="#ede9fe">./codando-de-madrugada.sh</tspan><tspan class="cursor" fill="#22d3ee"> █</tspan></text>
+    </g>
+  </g>
+</svg>

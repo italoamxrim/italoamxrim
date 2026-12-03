@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="300" viewBox="0 0 360 300" shape-rendering="crispEdges">
+  <defs>
+    <radialGradient id="g" cx="0.5" cy="0.45" r="0.5">
+      <stop offset="0" stop-color="#a855f7" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .l{animation:l 2.4s steps(1) infinite}
+      .l2{animation:l 2.4s steps(1) infinite .6s}
+      .l3{animation:l 2.4s steps(1) infinite 1.2s}
+      @keyframes l{0%{opacity:0}25%,100%{opacity:1}}
+      .c{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}
+      .s{animation:s 3.5s ease-in-out infinite}@keyframes s{0%,100%{transform:translateY(0);opacity:.2}50%{transform:translateY(-14px);opacity:.9}}
+    </style>
+  </defs>
+  <ellipse cx="180" cy="150" rx="175" ry="140" fill="url(#g)"/>
+
+  <!-- monitor -->
+  <rect x="70" y="40" width="220" height="150" fill="#2e1a5c"/>
+  <rect x="78" y="48" width="204" height="134" fill="#0d0820"/>
+  <!-- código -->
+  <g class="l"><rect x="90" y="62" width="40" height="8" fill="#c084fc"/><rect x="136" y="62" width="60" height="8" fill="#ede9fe"/></g>
+  <g class="l2"><rect x="102" y="78" width="30" height="8" fill="#22d3ee"/><rect x="138" y="78" width="90" height="8" fill="#a78bfa"/></g>
+  <g class="l3"><rect x="102" y="94" width="70" height="8" fill="#f0abfc"/><rect x="178" y="94" width="36" height="8" fill="#ede9fe"/></g>
+  <g class="l"><rect x="102" y="110" width="54" height="8" fill="#a78bfa"/><rect x="162" y="110" width="80" height="8" fill="#22d3ee"/></g>
+  <g class="l2"><rect x="90" y="126" width="24" height="8" fill="#c084fc"/></g>
+  <g class="l3"><rect x="90" y="150" width="16" height="8" fill="#c084fc"/><rect class="c" x="112" y="150" width="10" height="10" fill="#22d3ee"/></g>
+  <!-- base -->
+  <rect x="160" y="190" width="40" height="22" fill="#2e1a5c"/>
+  <rect x="120" y="212" width="120" height="10" fill="#3b2278"/>
+  <!-- mesa -->
+  <rect x="20" y="222" width="320" height="12" fill="#1d1238"/>
+  <!-- teclado -->
+  <rect x="96" y="236" width="168" height="16" fill="#3b2278"/>
+  <g fill="#7c3aed"><rect x="102" y="240" width="12" height="8"/><rect x="118" y="240" width="12" height="8"/><rect x="134" y="240" width="12" height="8"/><rect x="150" y="240" width="60" height="8"/><rect x="214" y="240" width="12" height="8"/><rect x="230" y="240" width="12" height="8"/><rect x="246" y="240" width="12" height="8"/></g>
+  <!-- caneca -->
+  <rect x="280" y="196" width="26" height="26" fill="#c084fc"/>
+  <rect x="306" y="202" width="8" height="14" fill="none" stroke="#c084fc" stroke-width="4"/>
+  <g fill="#e9d5ff"><rect class="s" x="286" y="180" width="4" height="10"/><rect class="s" style="animation-delay:1.2s" x="296" y="176" width="4" height="12"/></g>
+  <!-- lua na janela -->
+  <rect x="24" y="40" width="34" height="60" fill="#1a0e3a"/>
+  <circle cx="41" cy="62" r="9" fill="#ede9fe"/><circle cx="45" cy="59" r="8" fill="#1a0e3a"/>
+</svg>
